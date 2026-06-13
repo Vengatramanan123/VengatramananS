@@ -1,0 +1,124 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:      #0B0E17;
+  --surface: #111624;
+  --card:    #161D30;
+  --border:  #1E2840;
+  --accent:  #5B8AF0;
+  --accent2: #A78BFA;
+  --accent3: #34D399;
+  --text:    #E8EAF0;
+  --muted:   #6B7499;
+  --display: 'Syne', sans-serif;
+  --body:    'Inter', sans-serif;
+  --mono:    'JetBrains Mono', monospace;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ── SHARED SECTION STYLES ── */
+.section-label {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+.section-title {
+  font-family: var(--display);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+.section-desc {
+  color: var(--muted);
+  max-width: 500px;
+  margin-bottom: 60px;
+}
+
+/* ── BUTTONS ── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  padding: 14px 32px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: transform .2s, box-shadow .2s;
+  border: none;
+  cursor: pointer;
+  font-family: var(--body);
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(91,138,240,.4);
+  }
+}
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  padding: 14px 32px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: border-color .2s, background .2s;
+  background: transparent;
+  cursor: pointer;
+  font-family: var(--body);
+
+  &:hover {
+    border-color: var(--accent);
+    background: rgba(91,138,240,.07);
+  }
+}
+
+/* ── SCROLL REVEAL ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity .65s ease, transform .65s ease;
+
+  &.visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ── RESPONSIVE HELPERS ── */
+@media (max-width: 768px) {
+  section { padding-left: 24px !important; padding-right: 24px !important; }
+}
+@media (max-width: 480px) {
+  section { padding-left: 16px !important; padding-right: 16px !important; }
+  .btn-primary, .btn-ghost { padding: 12px 22px; font-size: 0.82rem; }
+}
+
+/* ── HIGHLIGHT ROWS ── */
+.highlight-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--muted);
+
+  .icon { color: var(--accent3); font-size: 1rem; }
+}

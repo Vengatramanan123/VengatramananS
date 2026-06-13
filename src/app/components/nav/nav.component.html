@@ -1,0 +1,18 @@
+<nav [class.scrolled]="activeSection !== ''">
+  <a class="nav-logo" (click)="scrollTo('hero')">
+    {{ name }}
+  </a>
+  <ul class="nav-links">
+    <li *ngFor="let link of links">
+      <a (click)="scrollTo(link.href)" [class.active]="activeSection === link.href">
+        {{ link.label }}
+      </a>
+    </li>
+  </ul>
+  <a class="nav-cta" href="mailto:vengatramanan81@gmail.com">Hire Me</a>
+  <button class="hamburger" (click)="menuOpen = !menuOpen">&#9776;</button>
+  <div class="mobile-menu" [class.open]="menuOpen">
+    <a *ngFor="let link of links" (click)="scrollTo(link.href)">{{ link.label }}</a>
+    <a href="mailto:vengatramanan81@gmail.com" class="mobile-cta">Hire Me</a>
+  </div>
+</nav>

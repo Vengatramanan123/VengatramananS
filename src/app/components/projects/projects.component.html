@@ -1,0 +1,18 @@
+<section id="projects">
+  <div class="section-label">Selected Work</div>
+  <h2 class="section-title">Projects That Shipped</h2>
+  <p class="section-desc">From enterprise ERP systems to freelance client work — built to perform at scale.</p>
+  <div class="projects-grid">
+    <div class="project-card reveal" *ngFor="let p of projects">
+      <div class="project-num">{{ p.num }}</div>
+      <div class="project-title">{{ p.title }}</div>
+      <p class="project-desc">{{ p.desc }}</p>
+      <div class="project-tags">
+        <span class="p-tag" *ngFor="let t of p.tags">{{ t }}</span>
+      </div>
+      <a *ngIf="p.link" class="project-link" [href]="p.link" target="_blank">
+        View Live Site →
+      </a>
+    </div>
+  </div>
+</section>

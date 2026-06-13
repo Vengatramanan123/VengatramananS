@@ -1,0 +1,17 @@
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-label">Let's Connect</div>
+    <h2 class="section-title">Open to Work</h2>
+    <p class="section-desc">Whether you have a project in mind or just want to talk tech — my inbox is always open.</p>
+    <div class="contact-cards">
+      <a class="contact-card reveal" *ngFor="let c of cards" [href]="c.href" target="_blank">
+        <div class="contact-icon">{{ c.icon }}</div>
+        <div>
+          <div class="contact-info-label">{{ c.label }}</div>
+          <div class="contact-info-val">{{ c.value }}</div>
+        </div>
+      </a>
+    </div>
+    <a href="mailto:vengatramanan81@gmail.com" class="btn-primary say-hello">Say Hello →</a>
+  </div>
+</section>

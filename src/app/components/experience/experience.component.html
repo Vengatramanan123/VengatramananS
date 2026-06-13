@@ -1,0 +1,18 @@
+<section id="experience">
+  <div class="section-label">Work History</div>
+  <h2 class="section-title">Where I've Made Impact</h2>
+  <p class="section-desc">Two years of building enterprise-grade systems that real companies depend on every day.</p>
+  <div class="timeline">
+    <div class="tl-item reveal" *ngFor="let exp of experiences">
+      <div class="tl-dot"></div>
+      <div class="tl-meta">
+        <span class="tl-date">{{ exp.date }}</span>
+        <span class="tl-company">{{ exp.company }}</span>
+      </div>
+      <div class="tl-role">{{ exp.role }}</div>
+      <ul class="tl-desc">
+        <li *ngFor="let bullet of exp.bullets">{{ bullet }}</li>
+      </ul>
+    </div>
+  </div>
+</section>

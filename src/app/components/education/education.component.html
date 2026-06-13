@@ -1,0 +1,24 @@
+<section id="education">
+  <div class="section-label">Background</div>
+  <h2 class="section-title">Education</h2>
+  <p class="section-desc">Strong academic foundation combined with constant self-directed learning.</p>
+  <div class="edu-grid">
+    <div class="edu-card reveal">
+      <div class="edu-card-label">Formal Education</div>
+      <div class="edu-degree">B.E. in Computer Science &amp; Engineering</div>
+      <div class="edu-school">Kings College of Engineering, Thanjavur</div>
+      <div class="edu-period">Aug 2019 — Jul 2023</div>
+      <span class="edu-cgpa">CGPA: 7.9 / 10</span>
+    </div>
+    <div class="edu-card reveal">
+      <div class="edu-card-label">Self-Learning · 2023 – Present</div>
+      <div class="edu-degree">Continuous Technical Growth</div>
+      <div class="edu-school">Exploring frameworks, cloud, and best practices independently</div>
+      <div class="self-items">
+        <div class="highlight-row" *ngFor="let item of selfLearning">
+          <span class="icon">✦</span> {{ item }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,19 @@
+<section id="skills">
+  <div class="section-label">Technical Skills</div>
+  <h2 class="section-title">What I Work With</h2>
+  <p class="section-desc">Proficient across the full stack — from pixel-level UI to database query optimization.</p>
+  <div class="skills-grid">
+    <div class="skill-card reveal" *ngFor="let group of groups">
+      <div class="skill-cat-label">{{ group.label }}</div>
+      <div class="skill-row" *ngFor="let skill of group.skills">
+        <div class="skill-row-top">
+          <span>{{ skill.name }}</span>
+          <span class="skill-pct">{{ skill.pct }}%</span>
+        </div>
+        <div class="bar-bg">
+          <div class="bar-fill" [style.width.%]="skill.pct"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

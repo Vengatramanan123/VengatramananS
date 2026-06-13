@@ -1,0 +1,38 @@
+<section id="about">
+  <div class="about-grid">
+    <div class="about-code reveal">
+      <div class="code-dot-row">
+        <div class="code-dot cd-r"></div>
+        <div class="code-dot cd-y"></div>
+        <div class="code-dot cd-g"></div>
+      </div>
+      <div class="code-body">
+        <span class="code-cmt">// developer.ts</span><br><br>
+        <span class="code-key">const</span> developer <span class="code-brace">=</span> <span class="code-brace">&#123;</span><br>
+        &nbsp;&nbsp;<span class="code-key">name:</span> <span class="code-str">{{ name }}</span>,<br>
+        &nbsp;&nbsp;<span class="code-key">role:</span> <span class="code-str">"Software Developer"</span>,<br>
+        &nbsp;&nbsp;<span class="code-key">location:</span> <span class="code-str">"Chennai, India"</span>,<br>
+        &nbsp;&nbsp;<span class="code-key">experience:</span> <span class="code-str">"2+ Years"</span>,<br>
+        &nbsp;&nbsp;<span class="code-key">stack:</span> <span class="code-brace">[</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">"React.js"</span>, <span class="code-str">"Angular"</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">"C#"</span>, <span class="code-str">"ASP.NET Core"</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-str">"MySQL"</span>, <span class="code-str">"PostgreSQL"</span><br>
+        &nbsp;&nbsp;<span class="code-brace">]</span>,<br>
+        &nbsp;&nbsp;<span class="code-key">openToWork:</span> <span class="code-num">true</span><br>
+        <span class="code-brace">&#125;;</span>
+      </div>
+    </div>
+
+    <div class="about-text reveal">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Crafting Software<br>That Scales.</h2>
+      <p>Hi, I'm Vengat. I'm a full-stack developer with a track record of modernizing legacy enterprise systems and shipping solutions that handle real-world scale — 100,000+ stock records, 2000+ daily invoices, and 150+ enterprise clients.</p>
+      <p>I thrive at the intersection of clean architecture and measurable business impact, whether that's cutting manual processing by 15% through automation or building banking reconciliation systems that handle high-volume data accurately.</p>
+      <div class="about-highlights">
+        <div class="highlight-row" *ngFor="let h of highlights">
+          <span class="icon">✦</span> {{ h }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
